@@ -1,0 +1,7 @@
+{
+  "name": "Safety Scout",
+  "description": "A predictive crime tracking application that uses AI to generate a real-time crime risk index for major counties in Georgia. The app provides a risk score, a breakdown of potential crime types, and preventative tips based on simulated machine learning analysis.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
